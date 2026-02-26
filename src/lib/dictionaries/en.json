@@ -122,5 +122,15 @@
         "info_address": "Main Office",
         "info_email": "Email Us",
         "info_phone": "Call Us"
+    },
+    "app_section": {
+        "badge": "Coming Soon",
+        "title": "Your Digital Companion for Hajj & Umrah",
+        "subtitle": "We are bringing the complete Hajj and Umrah experience to your fingertips. Manage your bookings, access live itineraries, and get 24/7 spiritual and logistical support directly from your smartphone.",
+        "feature_1": "Easy Booking Management",
+        "feature_2": "Real-time Itineraries & Tracking",
+        "feature_3": "24/7 In-App Support",
+        "apple_store": "Soon on App Store",
+        "google_play": "Soon on Google Play"
     }
 }
