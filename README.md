@@ -1,36 +1,55 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# وكالة مناسك الحج للسفر والسياحة (Manasik Al-Hajj)
 
-## Getting Started
+[![Next.js](https://img.shields.io/badge/Next.js-14-black?logo=next.js)](https://nextjs.org/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.4-38B2AC?logo=tailwind-css)](https://tailwindcss.com/)
+[![Framer Motion](https://img.shields.io/badge/Framer_Motion-11-f04b86?logo=framer)](https://www.framer.com/motion/)
 
-First, run the development server:
+منصة إلكترونية متكاملة وراقية مخصصة لعرض باقات الحج والعمرة، وتسهيل الإجراءات والخدمات السياحية لحجاج بيت الله الحرام والمعتمرين. تم تصميم الموقع لتوفير تجربة مستخدم استثنائية (Premium UX) تعكس روحانية الرحلة مع الحفاظ على أعلى معايير الجودة التقنية.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## ✨ المميزات الرئيسية
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- **دعم ثنائي اللغة (i18n):** دعم كامل للغتين العربية (RTL) والإنجليزية (LTR) مع التبديل السلس بينهما.
+- **تصميم تفاعلي وجذاب:** استخدام الحركات والرسوم المتحركة (Animations) المتطورة عبر مكتبة `Framer Motion` لإضافة حيوية وتفاعل ممتازين.
+- **متجاوب 100%:** تجربة مستخدم مثالية على جميع الأجهزة (الهواتف المحمولة، الأجهزة اللوحية، والشاشات المكتبية).
+- **عرض تفصيلي للباقات:** صفحات مقسمة وواضحة لاستعراض باقات الحج والعمرة بتصنيفاتها (الاقتصادية، المميزة، كبار الشخصيات).
+- **محتوى غني وتفاعلي:** يتضمن خطط الرحلات خطوة بخطوة (Itinerary Timeline)، قسم الأسئلة الشائعة بنظام الأكورديون (FAQ Accordion)، ومعارض صور الفنادق.
+- **متوافق مع محركات البحث (SEO):** بنية Next.js App Router متوافقة تماماً مع أفضل ممارسات الـ SEO.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🛠️ التقنيات المبني عليها الموقع
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- الإطار الأساسي (الفرونت إند): [Next.js 14 (App Router)](https://nextjs.org/)
+- بناء واجهات المستخدم: [React](https://reactjs.org/)
+- تنسيق وتصميم الواجهات: [Tailwind CSS](https://tailwindcss.com/)
+- الحركات التفاعلية: [Framer Motion](https://www.framer.com/motion/)
+- الأيقونات: [Lucide React](https://lucide.dev/)
 
-## Learn More
+## 🚀 كيفية تشغيل واختبار المشروع محلياً
 
-To learn more about Next.js, take a look at the following resources:
+اتبع الخطوات التالية لتشغيل المشروع على جهازك الشخصي:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+1. **تثبيت الحزم والاعتماديات (Dependencies):**
+   تأكد من وجود `Node.js`، ثم قم بتشغيل الأمر التالي في سطر الأوامر (Terminal):
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+   ```bash
+   npm install
+   ```
 
-## Deploy on Vercel
+2. **تشغيل الخادم المحلي (Development Server):**
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+   ```bash
+   npm run dev
+   ```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+3. **تصفح الموقع:**
+   افتح المتصفح وانتقل إلى الرابط [http://localhost:3000](http://localhost:3000). (ملاحظة: الموقع سيقوم تلقائياً بتوجيهك إلى النسخة العربية `/ar` كواجهة افتراضية).
+
+## 📁 هيكل ومجلدات المشروع الأساسية
+
+- `src/app/[lang]/`: يحتوي على جميع صفحات الموقع الديناميكية والتي تدعم التوجيه حسب اللغة (Routing).
+- `src/components/`: يحتوي على مكونات الواجهة القابلة لإعادة الاستخدام (مثل شريط التصفح NavBar، التذييل Footer، وعروض الباقات المميزة).
+- `src/lib/dictionaries/`: مجلد يحتوي على ملفات قواميس الترجمة (`ar.json` و `en.json`) المسؤولة عن توفير المحتوى المترجم بشكل كامل ومستقل لكل لغة.
+- `public/`: مجلد يضم جميع الملفات الثابتة كالشعارات والصور والخلفيات.
+
+## 🤝 المساهمة والتطوير
+
+الموقع مُجهز ببنية نظيفة وقابلة للتوسع. يمكن إضافة صفحات جديدة بسهولة عبر إنشاء مجلدات داخل `src/app/[lang]/` وتحديث ملفات القواميس في `src/lib/dictionaries/` دون التأثير على البنية الأساسية لدعم تعدد اللغات.
